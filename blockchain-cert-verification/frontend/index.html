@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Certificate Verification</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h2>Certificate Verification Portal</h2>
+    <section>
+        <h3>Issue Certificate</h3>
+        <form id="issueForm">
+            <input type="text" id="studentName" placeholder="Student Name" required>
+            <input type="text" id="regNoIssue" placeholder="Registration No" required>
+            <input type="text" id="department" placeholder="Department">
+            <input type="text" id="issuedBy" placeholder="Issued By">
+            <input type="date" id="issueDate">
+            <input type="text" id="certHashIssue" placeholder="Certificate Hash">
+            <button type="submit">Issue</button>
+        </form>
+        <p id="issueResult"></p>
+    </section>
+
+    <section>
+        <h3>Verify Certificate</h3>
+        <form id="verifyForm">
+            <input type="text" id="regNo" placeholder="Enter Registration No">
+            <input type="text" id="certHash" placeholder="Enter Certificate Hash">
+            <button type="submit">Verify</button>
+        </form>
+        <p id="result"></p>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
